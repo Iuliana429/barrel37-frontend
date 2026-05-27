@@ -6,7 +6,7 @@ import './index.css';
 
 // --- ASSIGNMENT 4: HTTPS LINUX (WSL) SERVER CONNECTION ---
 const client = new ApolloClient({
-    uri: 'https://YOUR-RENDER-URL.onrender.com/graphql',
+    uri: 'https://barrel37-backend-good.onrender.com/graphql',
     cache: new InMemoryCache(),
 });
 
