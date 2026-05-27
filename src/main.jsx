@@ -1,16 +1,19 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
-import App from './App';
+import App from './App.jsx';
 import { ApolloClient, InMemoryCache, ApolloProvider } from '@apollo/client';
+import './index.css';
 
+// --- ASSIGNMENT 4: HTTPS LINUX (WSL) SERVER CONNECTION ---
 const client = new ApolloClient({
-    // Changed from localhost to your live Render URL!
-    uri: 'https://barrel37-backend-good.onrender.com/graphql',
+    uri: 'https://YOUR-RENDER-URL.onrender.com/graphql',
     cache: new InMemoryCache(),
 });
 
 ReactDOM.createRoot(document.getElementById('root')).render(
-    <ApolloProvider client={client}>
-        <App />
-    </ApolloProvider>
+    <React.StrictMode>
+        <ApolloProvider client={client}>
+            <App />
+        </ApolloProvider>
+    </React.StrictMode>,
 );
