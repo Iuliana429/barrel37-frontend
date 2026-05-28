@@ -44,8 +44,8 @@ const DELETE_ITEM = gql`mutation DeleteItem($id: ID!, $username: String!, $role:
 const TOGGLE_GEN = gql`mutation ToggleGen($action: String!) { toggleGenerator(action: $action) }`;
 
 // --- ASSIGNMENT 4: HTTPS LINUX (WSL) SERVER CONNECTION ---
-const API_BASE = "https://barrel37-backend-good.onrender.com/api";
-const SOCKET_URL = "https://barrel37-backend-good.onrender.com";
+const API_BASE = "https://barrel37-backend-production.up.railway.app/api";
+const SOCKET_URL = "https://barrel37-backend-production.up.railway.app";
 const socket = io(SOCKET_URL);
 
 function App() {
